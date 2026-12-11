@@ -3,7 +3,7 @@
 - Nama : Andrea Iqrar Haqiqi
 - NIM : 263040070
 - Kelas : B
-- Live : https://username.github.io/itw2026_project1_[nim]/
+- Live : https://andreeiq.github.io/itw2026_project1_263040070/
   
 ## Deskripsi
 Website ini adalah Portofolio tentang diri saya.

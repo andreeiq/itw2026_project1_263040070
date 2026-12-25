@@ -94,10 +94,10 @@ h2 {
 .hero {
     min-height: 85vh;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    padding: 60px 8%;
+    align-items: center;
     gap: 40px;
+    background-color: #f8f5ef;
 }
 
 .hero-content {
@@ -105,44 +105,48 @@ h2 {
 }
 
 .hero-label {
-    color: #b77948;
-    font-size: 14px;
+    color: #a47750;
+    font-size: 15px;
     margin-bottom: 15px;
 }
 
 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 10px;
-    color: #292b2a;
+    font-size: 55px;
+    line-height: 1.2;
+    color: #33271f;
+    margin-bottom: 15px;
 }
 
 .hero h1 span {
-    color: #b77948;
+    color: #a47750;
 }
 
 .hero h2 {
-    font-size: 23px;
-    margin-bottom: 18px;
+    font-size: 24px;
+    margin-bottom: 15px;
 }
 
 .hero-description {
-    line-height: 1.8;
     color: #666666;
     margin-bottom: 25px;
 }
 
+.hero-button {
+    display: flex;
+    gap: 15px;
+}
+
 .btn-primary {
     display: inline-block;
-    background-color: #292b2a;
-    color: #ffffff;
-    padding: 13px 22px;
-    border-radius: 5px;
-    text-decoration: none;
+    background-color: #493729;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
     transition: 0.3s;
 }
 
 .btn-primary:hover {
-    background-color: #b77948;
+    background-color: #a47750;
 }
 
 .hero-visual {
@@ -152,15 +156,25 @@ h2 {
 }
 
 .pixel-card {
-    background-color: #ffffff;
-    padding: 45px;
+    width: 280px;
+    padding: 45px 25px;
     text-align: center;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    background-color: #493729;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(73, 55, 41, 0.2);
 }
 
 .pixel-symbol {
-    font-size: 55px;
+    font-size: 60px;
     font-weight: bold;
-    color: #b77948;
+}
+
+.pixel-card p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.pixel-card small {
+    color: #e2cbb5;
 }

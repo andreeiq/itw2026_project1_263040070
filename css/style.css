@@ -90,12 +90,6 @@ h2 {
     padding: 10px 18px;
     border-radius: 8px;
 }
-/* MENU NAVIGASI */
-.menu {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
 /* BAGIAN BERANDA */
 .hero {
     min-height: 85vh;

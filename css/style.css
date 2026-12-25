@@ -69,4 +69,85 @@ body {
 .menu .menu-kontak {
     border: 1px solid #202b2a;
     padding: 11px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu .menu-kontak:hover {
+    background-color: #202b2a;
+    color: #f4f0e6;
+}
+/* BAGIAN BERANDA */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    color: #b77948;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #292b2a;
+}
+
+.hero h1 span {
+    color: #b77948;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    line-height: 1.8;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #292b2a;
+    color: #ffffff;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #b77948;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pixel-card {
+    background-color: #ffffff;
+    padding: 45px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.pixel-symbol {
+    font-size: 55px;
+    font-weight: bold;
+    color: #b77948;
 }

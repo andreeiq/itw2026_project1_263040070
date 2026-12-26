@@ -40,9 +40,11 @@
           <h1>Halo, saya <span>Andrea</span></h1>
           <h2>Mahasiswa Teknik Informatika</h2>
           <p class="hero-description">
-            Saya Andrea Iqrar Haqiqi, seorang mahasiswa Universitas Pasundan
-            yang sedang belajar dan mengembangkan diri di bidang teknologi,
-            khususnya pengembangan website.
+            Saya mulai mengenal pengembangan web lewat perkuliahan di Teknik
+            Informatika. Saya senang melihat baris kode berubah menjadi tampilan
+            yang bisa dibuka siapa saja. Saat ini saya fokus memperkuat dasar
+            HTML dan CSS, terutama tag semantik, tata letak, dan tampilan yang
+            nyaman di HP.
           </p>
           <div class="hero-button">
             <a href="#proyek" class="btn-primary">Lihat Proyek Saya</a>
@@ -72,10 +74,10 @@
           </p>
 
           <p>
-            Saya memiliki ketertarikan dalam dunia teknologi, khususnya
-            pengembangan website. Saat ini saya sedang mempelajari HTML dan CSS
-            untuk membangun website yang menarik, responsif, dan mudah
-            digunakan.
+            Saya tertarik pada pengembangan website dan cyber security. Saat ini
+            saya sedang mempelajari HTML dan CSS, serta ingin mengenal lebih
+            jauh cara menjaga keamanan website dan data. Portofolio ini menjadi
+            tempat saya menampilkan hasil belajar dan proyek yang saya kerjakan.
           </p>
 
           <p>
@@ -126,7 +128,7 @@
           <div class="projects-list">
             <article class="project-card">
               <img
-                src="img/project-1.webp"
+                src="img/hero2.webp"
                 alt="Tampilan halaman depan website portofolio Andrea"
               />
               <h3>Website Portofolio Pribadi</h3>
@@ -139,6 +141,10 @@
             </article>
 
             <article class="project-card">
+              <img
+                src="img/hero3.webp"
+                alt="Tampilan halaman depan website studi kasus HTML"
+              />
               <h3>Studi Kasus HTML</h3>
               <p>
                 Menerapkan elemen HTML dan Semantic HTML dalam pembuatan halaman
@@ -148,6 +154,10 @@
             </article>
 
             <article class="project-card">
+              <img
+                src="img/hero4.webp"
+                alt="Tampilan halaman depan website studi kasus CSS"
+              />
               <h3>Studi Kasus CSS</h3>
               <p>
                 Menerapkan CSS untuk mengatur warna, ukuran, jarak, dan tampilan
@@ -170,33 +180,24 @@
           </p>
 
           <div class="contact-info">
-            <p><strong>Nama:</strong> Andrea Iqrar Haqiqi</p>
-            <p><strong>Kampus:</strong> Universitas Pasundan</p>
-            <p>
-              <strong>Email:</strong>
-              <a href="mailto:iqrarhaqiqi17@gmail.com"
-                >iqrarhaqiqi17@gmail.com</a
-              >
-            </p>
+            <form
+              class="contact-form"
+              action="mailto:iqrarhaqiqi17@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" required />
+
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="4" required></textarea>
+
+              <button type="submit" class="btn-primary">Kirim Pesan</button>
+            </form>
           </div>
-
-          <form
-            class="contact-form"
-            action="mailto:iqrarhaqiqi17@gmail.com"
-            method="post"
-            enctype="text/plain"
-          >
-            <label for="nama">Nama</label>
-            <input type="text" id="nama" name="nama" required />
-
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required />
-
-            <label for="pesan">Pesan</label>
-            <textarea id="pesan" name="pesan" rows="4" required></textarea>
-
-            <button type="submit" class="btn-primary">Kirim Pesan</button>
-          </form>
         </div>
       </section>
     </main>

@@ -237,7 +237,7 @@ h2 {
   margin-bottom: 14px;
 }
 
-/* KOTAK DI BELAKANG TEKS */
+/* BACKGROUND KOTAK */
 .about {
   background-image: linear-gradient(rgba(140, 98, 62, 0.1) 2px, transparent 2px),
     linear-gradient(90deg, rgba(140, 98, 62, 0.1) 2px, transparent 2px);
@@ -348,7 +348,7 @@ h2 {
   }
 }
 
-/* TABLET DAN HP */
+/* HP */
 @media (max-width: 800px) {
   .navbar {
     padding: 15px 6%;

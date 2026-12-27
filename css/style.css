@@ -406,3 +406,16 @@ h2 {
     transition: none !important;
   }
 }
+.project-card {
+  position: relative;
+}
+.project-link {
+  display: block;
+  margin-top: 12px;
+  color: inherit;
+}
+.project-link::after {
+  content:"";
+  position: absolute;
+  inset: 0;
+}

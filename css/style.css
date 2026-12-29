@@ -103,7 +103,7 @@ h2 {
   background-color: var(--aksen);
   color: var(--putih);
 }
-/* Tombol menu HP disembuyikan di layar besar */
+/* Tombol menu HP disembunyikan di layar besar */
 #menu-toggle,
 .hamburger {
   display: none;

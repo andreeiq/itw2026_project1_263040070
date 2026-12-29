@@ -18,11 +18,13 @@ proyek latihan, dan form kontak.
 - Foto hero adalah foto diri saya sendiri
   
 ## AI Log 
-| No | Tanggal    |  Tool  | Tujuan Penggunaan | Hasil yang Digunakan | 
-| 1 | 22 Des 2026 | Claude | Mencari ide desain portofolio | Referensi desain, kemudian saya sesuaikan sendiri |
-| 2 | 22 Des 2026 | Claude | Memahami CSS | Penjelasan kode, kemudian saya pelajari dan terapkan |
-| 3 | 26 Des 2026 | Claude | Memperbaiki tampilan responsif | Saran CSS untuk tampilan di HP |
-| 4 | 26 Des 2026 | Claude | Meninjau kode CSS | Saran perbaikan, kemudian saya sesuaikan kembali |
+22 Des 2026 (Claude)
+- Mencari ide desain portofolio, lalu saya sesuaikan sendiri.
+- Memahami CSS, lalu saya pelajari dan terapkan.
+
+26 Des 2026 (Claude)
+- Meminta saran CSS untuk tampilan di HP.
+- Meninjau kode CSS, lalu saya sesuaikan kembali.
 
 ## Bonus yang diklaim 
 - Form Kontak

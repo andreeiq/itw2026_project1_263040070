@@ -12,7 +12,7 @@
 }
 
 /* PENGATURAN DASAR */
-/* Variabel jarak bawaan browser*/
+/* Hapus jarak bawaan browser*/
 * {
   margin: 0;
   padding: 0;
@@ -52,7 +52,7 @@ h2 {
 }
 
 /* NAVBAR */
-/* navbar mendatang dan menempel diatas saat di scroll */
+/* navbar mendatar dan menempel diatas saat di-scroll */
 .navbar {
   display: flex;
   flex-wrap: wrap;
@@ -278,11 +278,6 @@ h2 {
   text-align: center;
   padding: 20px;
   font-size: 14px;
-}
-
-:root:has(#dark-toggle:checked) .footer {
-  background-color: var(--putih);
-  color: var(--teks);
 }
 
 /* HP */

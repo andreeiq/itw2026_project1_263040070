@@ -25,5 +25,4 @@ proyek latihan, dan form kontak.
 | 4 | 26 Des 2026 | Claude | Meninjau kode CSS | Saran perbaikan, kemudian saya sesuaikan kembali |
 
 ## Bonus yang diklaim 
-- Dark mode
 - Form Kontak

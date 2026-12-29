@@ -109,57 +109,6 @@ h2 {
   display: none;
 }
 
-/* SWITCH DARK MODE */
-/* Checkbox disembunyikan, hanya label yang terlihat */
-#dark-toggle {
-  position: absolute;
-  opacity: 0;
-}
-.switch {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-left: auto;
-  margin-right: 24px;
-  cursor: pointer;
-}
-.switch span {
-  width: 46px;
-  height: 24px;
-  padding: 3px;
-  background-color: var(--krem);
-  border-radius: 20px;
-}
-.switch span::before {
-  content: "";
-  display: block;
-  width: 18px;
-  height: 18px;
-  background-color: var(--cokelat);
-  border-radius: 50%;
-  transition: 0.3s;
-}
-/* Saat checkbox dicentang, pindahkan lingkaran ke kanan */
-#dark-toggle:checked + .switch span::before {
-  transform: translateX(22px);
-}
-#dark-toggle:focus-visible + .switch span {
-  outline: 2px solid var(--aksen);
-}
-
-/* WARNA SAAT DARK MODE */
-/* Ganti semua warna saat dark mode aktif */
-:root:has(#dark-toggle:checked) {
-  --latar: #1f1610;
-  --putih: #2b1f17;
-  --teks: #f1e6d8;
-  --abu: #cbb9a7;
-  --cokelat: #e2cbb5;
-  --cokelat-tua: #fbf1e4;
-  --aksen: #d9a876;
-  --krem: #5a4231;
-}
-
 /* BAGIAN BERANDA */
 /* Beranda dengan tinggi 85% layar, konten di tengah, dan background kotak */
 .hero {

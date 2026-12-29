@@ -15,7 +15,7 @@ proyek latihan, dan form kontak.
 - Font : Arial. Bentuknya sederhana dan sudah ada di hampir semua perangkat.
   
 ## Kredit aset
-- Foto hero dari screenshot saya sendiri
+- Foto hero adalah foto diri saya sendiri
   
 ## AI Log 
 | No | Tanggal    |  Tool  | Tujuan Penggunaan | Hasil yang Digunakan | 
